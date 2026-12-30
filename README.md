@@ -25,14 +25,14 @@
 
 ### Core skills
 
+- **AI / GenAI platform:** GenAI observability & analytics, AI safety/usage dashboards, token & model-cost attribution, FinOps
+- **Cloud data:** GCP / Azure / AWS, BigQuery, ETL/ELT pipelines, Python / PySpark / SQL, Splunk, Prometheus, Apptio
 - **Backend:** Java, Spring / Spring Boot microservices, REST APIs
 - **Distributed systems:** Event-driven architecture, Kafka & Kafka Streams, high-throughput systems
 - **Data:** Apache Spark pipelines, large-scale data processing, Oracle & MongoDB
 - **Platform:** OpenShift / Kubernetes, Linux, CI/CD with Jenkins, Azure DevOps, GitHub Actions
 - **Reliability:** Performance tuning, root-cause analysis, observability, production debugging
 - **Security:** Secure SDLC, API security, OAuth / TLS
-- **AI platform:** GenAI observability & analytics, AI safety/usage dashboards, token & model-cost attribution, FinOps
-- **Cloud data:** GCP / Azure / AWS, BigQuery, ETL/ELT pipelines, Python / PySpark / SQL, Splunk, Prometheus, Apptio
 - **Leadership:** Technical mentoring, code reviews, cross-functional collaboration
 
 ### Key systems designed & delivered
