@@ -1,8 +1,8 @@
 # Hi, I'm Sumanth 👋
 
-**Lead Software Engineer · Distributed Systems · Real-time Data Platforms — Bengaluru, India**
+**Lead Software Engineer · Enterprise AI Platforms · Distributed Systems — Bengaluru, India**
 
-13+ years designing and building large-scale distributed systems, real-time data platforms, and enterprise backend applications in highly regulated environments. I work on performance, reliability, and debugging complex production systems — and mentor engineers along the way.
+13+ years designing and building large-scale distributed systems, real-time data platforms, and enterprise backend applications in highly regulated environments. For the past year I've led engineering on our enterprise AI platform — observability, analytics, and FinOps for Generative AI applications. I work on performance, reliability, and debugging complex production systems — and mentor engineers along the way.
 
 ### What I work with
 
@@ -17,6 +17,11 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat&logo=googlebigquery&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
 
 ### Core skills
 
@@ -26,10 +31,13 @@
 - **Platform:** OpenShift / Kubernetes, Linux, CI/CD with Jenkins, Azure DevOps, GitHub Actions
 - **Reliability:** Performance tuning, root-cause analysis, observability, production debugging
 - **Security:** Secure SDLC, API security, OAuth / TLS
+- **AI platform:** GenAI observability & analytics, AI safety/usage dashboards, token & model-cost attribution, FinOps
+- **Cloud data:** GCP / Azure / AWS, BigQuery, ETL/ELT pipelines, Python / PySpark / SQL, Splunk, Prometheus, Apptio
 - **Leadership:** Technical mentoring, code reviews, cross-functional collaboration
 
 ### Key systems designed & delivered
 
+- 📊 **Tachyon IQ — Enterprise AI Observability & Analytics Platform** *(current, past year)* — centralised visibility into GenAI applications, API performance, infrastructure health, model consumption, cloud spend, and AI governance across GCP, Azure, AWS, Splunk, Prometheus, Apptio, MongoDB, Kafka, and Oracle. Health, Safety, Usage, and FinOps dashboards; token-based cost attribution and use-case-level allocation; automated ETL for cloud billing and API health; Oracle-to-BigQuery migration; Kubernetes CronJobs / Autosys orchestration
 - 🕵️ **Real-Time Fraud Detection Platform** — Kafka-based streaming architecture processing millions of customer events per day with low-latency detection pipelines
 - 🧬 **Fraud Feature Engineering Data Platform** — Spark-based distributed pipelines generating behavioural features for fraud models from large-scale transaction data
 - 🤖 **AI-Powered Fraud Analyst Assistant** — GenAI workflows for automated case summarisation and investigation support
@@ -37,7 +45,7 @@
 
 ### Experience & education
 
-- 💼 **Lead Software Engineer, Wells Fargo** (2022 – present) — distributed backend services for enterprise fraud detection and case management
+- 💼 **Lead Software Engineer, Wells Fargo** (2022 – present) — past year leading engineering on the enterprise AI platform (Tachyon IQ); previously distributed backend services for fraud detection and case management
 - 🎓 PG Diploma in Artificial Intelligence / Machine Learning — **BITS Pilani**
 - 🎓 Bachelor of Engineering, ECE — **CBIT Hyderabad**
 
